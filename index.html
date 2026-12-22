@@ -45,7 +45,7 @@
         <p class="intro">
           I am a software engineer and researcher interested in reliable and adaptive distributed
           systems. My work explores how systems can observe their behaviour, diagnose problems,
-          and adapt—particularly when AI workloads run across cloud and edge infrastructure.
+          and adapt when AI workloads run across cloud and edge infrastructure.
         </p>
         <p>
           My experience spans cloud infrastructure, Kubernetes, federated learning, and applied
@@ -53,27 +53,41 @@
         </p>
 
         <section class="home-section">
-          <h2>Current interests</h2>
+          <h2>Interests</h2>
           <ul>
             <li>Reliable and adaptive distributed AI systems</li>
-            <li>Observability, root-cause diagnosis, and runtime adaptation</li>
             <li>Distributed inference over imperfect networks</li>
             <li>Cloud, edge, and Kubernetes-based systems</li>
           </ul>
         </section>
+
+        <h2>Education</h2>
+        <article class="entry">
+          <h3>Carnegie Mellon University Africa</h3>
+          <p>MS in Information Technology · August 2023–May 2025</p>
+        </article>
+        <article class="entry">
+          <h3>Makerere University</h3>
+          <p>BSc in Software Engineering · August 2017–September 2022</p>
+        </article>
+
+        <h2>Technical skills</h2>
+        <dl class="skills">
+          <dt>Programming</dt>
+          <dd>Go, Python, C, Java, JavaScript, Bash</dd>
+          <dt>Infrastructure</dt>
+          <dd>Kubernetes, Docker, Terraform, Ansible, AWS, GCP, Azure, OpenStack, Linux</dd>
+          <dt>Cloud-native</dt>
+          <dd>ArgoCD, GitOps, Prometheus, Grafana, Cilium</dd>
+          <dt>Machine learning</dt>
+          <dd>Apache Spark, Flower, TensorFlow, scikit-learn, pandas, NLP</dd>
+          <dt>Other</dt>
+          <dd>Git, GitHub Actions, Node.js, Scrum, test-driven development</dd>
+        </dl>
       </section>
 
       <section class="tab-panel" id="panel-research" role="tabpanel" aria-labelledby="tab-research" hidden>
         <h1>Research</h1>
-
-        <h2>Research interests</h2>
-        <ul>
-          <li>Reliability and uncertainty in distributed AI systems and inference</li>
-          <li>Systems observability and root-cause diagnosis</li>
-          <li>Runtime adaptation across cloud and edge infrastructure</li>
-          <li>Federated and split learning over imperfect networks</li>
-          <li>Kubernetes and cloud-native systems</li>
-        </ul>
 
         <h2>Publications</h2>
         <article class="entry">
@@ -106,7 +120,7 @@
 
         <h2>Research projects</h2>
         <article class="entry">
-          <h3>Suture: Kubernetes Operator Observability</h3>
+          <h3>Kubernetes Operator Observability</h3>
           <p>
             A Go-based reverse proxy for observing and analysing interactions between Kubernetes
             operators and the Kubernetes API server. The work includes request tracking,
@@ -118,13 +132,6 @@
           <p>
             Applied natural-language processing and machine-learning methods to classify recurring
             operational problems reported in Kubernetes operator issue discussions.
-          </p>
-        </article>
-        <article class="entry">
-          <h3>Federated Learning in Resource-Constrained Environments</h3>
-          <p>
-            Built and evaluated a Kubernetes-based federated-learning testbed, studying the effects
-            of network latency, packet loss, and client failures on distributed training.
           </p>
         </article>
       </section>
@@ -184,35 +191,11 @@
           <h2>Technical Lead · DELV – Career Pathways</h2>
           <p class="meta">September 2020–February 2022</p>
         </article>
-
-        <h2>Education</h2>
-        <article class="entry">
-          <h3>Carnegie Mellon University Africa</h3>
-          <p>MS in Information Technology · August 2023–May 2025</p>
-        </article>
-        <article class="entry">
-          <h3>Makerere University</h3>
-          <p>BSc in Software Engineering · August 2017–September 2022</p>
-        </article>
-
-        <h2>Technical skills</h2>
-        <dl class="skills">
-          <dt>Programming</dt>
-          <dd>Go, Python, C, Java, JavaScript, Bash</dd>
-          <dt>Infrastructure</dt>
-          <dd>Kubernetes, Docker, Terraform, Ansible, AWS, GCP, Azure, OpenStack, Linux</dd>
-          <dt>Cloud-native</dt>
-          <dd>Argo CD, GitOps, Prometheus, Grafana, Cilium</dd>
-          <dt>Data and machine learning</dt>
-          <dd>Apache Spark, Flower, TensorFlow, scikit-learn, pandas, NLP</dd>
-          <dt>Other</dt>
-          <dd>Git, GitHub Actions, Node.js, Scrum, test-driven development</dd>
-        </dl>
       </section>
     </main>
 
     <footer>
-      <p>© <span id="year"></span> Mike Mwanje</p>
+      <p>© 2027 Mike Mwanje</p>
     </footer>
   </div>
 
@@ -275,7 +258,6 @@
       });
 
       setTheme(initialTheme);
-      document.getElementById("year").textContent = new Date().getFullYear();
 
       const requestedTab = window.location.hash.slice(1);
       const validTabs = tabButtons.map((button) => button.dataset.tab);
