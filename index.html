@@ -1,229 +1,286 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Mike Mwanje — software engineer and researcher working on distributed systems, cloud infrastructure, Kubernetes, and edge AI.">
-    <title>Mike Mwanje | Software Engineer &amp; Researcher</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mike Mwanje — software engineer and researcher working on reliable distributed systems.">
+  <title>Mike Mwanje</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <a class="skip-link" href="#main">Skip to main content</a>
-    <div class="container">
-        <aside class="sidebar" aria-label="Profile and navigation">
-            <div class="profile">
-                <img src="https://avatars.githubusercontent.com/u/41787587?v=4" alt="Mike Mwanje" class="profile-img" width="120" height="120">
-                <div class="profile-name">
-                    <h1>Mike Mwanje</h1>
-                    <p class="title">Software Engineer &amp; Researcher</p>
-                </div>
-            </div>
-            
-            <ul class="contact-links">
-                <li>
-                    <a href="https://blog.mwanje.me" target="_blank" rel="noopener noreferrer">
-                        <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24">
-                            <path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"/>
-                        </svg>
-                        Blog
-                    </a>
-                </li>
-                <li>
-                    <a href="mailto:mwanjemike767@gmail.com">
-                        <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24">
-                            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.89 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
-                        </svg>
-                        Email
-                    </a>
-                </li>
-                <li>
-                    <a href="https://github.com/123MwanjeMike" target="_blank" rel="noopener noreferrer">
-                        <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24">
-                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                        </svg>
-                        GitHub
-                    </a>
-                </li>
-                <li>
-                    <a href="https://drive.google.com/file/d/1zlNpGlEPR-I97qHdF2OHst8nmZQTb6Wv/view?usp=sharing" target="_blank" rel="noopener noreferrer">
-                        <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24">
-                            <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/>
-                        </svg>
-                        Résumé
-                    </a>
-                </li>
-                <li>
-                    <a href="https://www.linkedin.com/in/mike-mwanje-470b15155/" target="_blank" rel="noopener noreferrer">
-                        <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24">
-                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-                        </svg>
-                        LinkedIn
-                    </a>
-                </li>
-                <li>
-                    <a href="https://scholar.google.com/citations?hl=en&amp;user=2TjPjXwAAAAJ" target="_blank" rel="noopener noreferrer">
-                        <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24">
-                            <path d="M12,3L1,9L12,15L21,10.09V17H23V9M5,13.18V17.18L12,21L19,17.18V13.18L12,17L5,13.18Z"/>
-                        </svg>
-                        Google Scholar
-                    </a>
-                </li>
-            </ul>
-            <nav class="section-nav" aria-label="On this page">
-                <a href="#research">Research interests</a>
-                <a href="#publications">Publications</a>
-                <a href="#selected-research">Selected research</a>
-                <a href="#experience">Experience</a>
-                <a href="#projects">Projects</a>
-                <a href="#education">Education</a>
-                <a href="#skills">Skills</a>
-            </nav>
-        </aside>
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="identity">
+        <a class="site-name" href="#home" data-tab-link="home">Mike Mwanje</a>
+        <p class="site-role">Software Engineer &amp; Researcher</p>
+      </div>
 
-        <main class="main-content" id="main" tabindex="-1">
-            <div class="intro">
-                <p>I am a software engineer and researcher with over five years of experience in distributed systems, cloud infrastructure, and edge computing. My research focuses on understanding and improving the reliability and performance of computing systems, from Kubernetes operators to federated learning at the network edge.</p>
-                <p>I hold an MS in Information Technology from Carnegie Mellon University Africa and previously worked as a DevOps engineer at AirQo.</p>
-            </div>
+      <div class="header-right">
+        <nav class="external-links" aria-label="External links">
+          <a href="https://blog.mwanje.me" target="_blank" rel="noreferrer">Blog</a>
+          <a href="mailto:mwanjemike767@gmail.com">Email</a>
+          <a href="https://github.com/123MwanjeMike" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://drive.google.com/file/d/1zlNpGlEPR-I97qHdF2OHst8nmZQTb6Wv/view?usp=sharing" target="_blank" rel="noreferrer">Résumé</a>
+          <a href="https://www.linkedin.com/in/mike-mwanje-470b15155/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://scholar.google.com/citations?hl=en&amp;user=2TjPjXwAAAAJ" target="_blank" rel="noreferrer">Scholar</a>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme">Dark mode</button>
+      </div>
+    </header>
 
-            <section class="section" id="research">
-                <h2>Research Interests</h2>
-                <ul class="research-interests">
-                    <li>Distributed systems and observability</li>
-                    <li>Cloud-native systems and Kubernetes operators</li>
-                    <li>Distributed machine learning and federated learning</li>
-                    <li>Edge computing and resource-constrained networks</li>
-                </ul>
-            </section>
+    <nav class="tabs" role="tablist" aria-label="Main navigation">
+      <button class="tab-button" id="tab-home" type="button" role="tab"
+              aria-selected="true" aria-controls="panel-home" data-tab="home">Home</button>
+      <button class="tab-button" id="tab-research" type="button" role="tab"
+              aria-selected="false" aria-controls="panel-research" data-tab="research" tabindex="-1">Research</button>
+      <button class="tab-button" id="tab-projects" type="button" role="tab"
+              aria-selected="false" aria-controls="panel-projects" data-tab="projects" tabindex="-1">Projects</button>
+      <button class="tab-button" id="tab-experience" type="button" role="tab"
+              aria-selected="false" aria-controls="panel-experience" data-tab="experience" tabindex="-1">Experience</button>
+    </nav>
 
-            <section class="section" id="publications">
-                <h2>Selected Publications</h2>
-                <article class="publication-item">
-                    <h3 class="item-title"><a href="https://arxiv.org/abs/2605.03870">Surviving the Edge: Federated Learning under Networking and Resource Constraints</a></h3>
-                    <p class="item-meta"><strong>Mike Mwanje</strong>, Okemawo Obadofin, Theophilus Benson, Joao Barros</p>
-                    <p class="publication-venue">arXiv preprint · May 2026</p>
-                    <p class="item-description">We study how network degradation and limited computing resources affect federated learning, and evaluate transport-layer adjustments to improve its reliability at the edge.</p>
-                    <div class="item-links"><a href="https://arxiv.org/abs/2605.03870">arXiv</a><a href="https://arxiv.org/pdf/2605.03870">PDF</a></div>
-                </article>
+    <main>
+      <section class="tab-panel" id="panel-home" role="tabpanel" aria-labelledby="tab-home">
+        <h1>About</h1>
+        <p class="intro">
+          I am a software engineer and researcher interested in reliable and adaptive distributed
+          systems. My work explores how systems can observe their behaviour, diagnose problems,
+          and adapt—particularly when AI workloads run across cloud and edge infrastructure.
+        </p>
+        <p>
+          My experience spans cloud infrastructure, Kubernetes, federated learning, and applied
+          machine learning.
+        </p>
 
-                <article class="publication-item">
-                    <h3 class="item-title"><a href="https://proceedings.mlr.press/v362/namuganga26a.html">How Widespread Is Accent-Language Confusion in MMS-LID? A Broad Sweep Across African Accents in AfriSpeech-200</a></h3>
-                    <p class="item-meta">Emmilly Immaculate Namuganga, <strong>Mike Mwanje</strong></p>
-                    <p class="publication-venue">AfriLang AI 2026 · PMLR 362, pp. 13–24</p>
-                    <p class="item-description">We evaluate language identification across 39 African English accents, examining how accent influences model predictions and which languages receive incorrect classifications.</p>
-                    <div class="item-links"><a href="https://proceedings.mlr.press/v362/namuganga26a.html">Proceedings</a><a href="https://raw.githubusercontent.com/mlresearch/v362/main/assets/namuganga26a/namuganga26a.pdf">PDF</a></div>
-                </article>
-            </section>
+        <section class="home-section">
+          <h2>Current interests</h2>
+          <ul>
+            <li>Reliable and adaptive distributed AI systems</li>
+            <li>Observability, root-cause diagnosis, and runtime adaptation</li>
+            <li>Distributed inference over imperfect networks</li>
+            <li>Cloud, edge, and Kubernetes-based systems</li>
+          </ul>
+        </section>
+      </section>
 
-            <section class="section" id="selected-research">
-                <h2>Selected Research</h2>
-                <article class="project-item">
-                    <h3 class="item-title">Suture — Kubernetes Operator Observability</h3>
-                    <p class="item-meta">Carnegie Mellon University Africa · 2025–2026</p>
-                    <p class="item-description">Worked on instrumentation and monitoring for Kubernetes operators, including request identification and latency measurement in ports of the Argo CD, Prometheus, and MariaDB operators.</p>
-                    <div class="item-links">
-                        <a href="https://github.com/123MwanjeMike/suture-port-argocd-operator">Argo CD port</a>
-                        <a href="https://github.com/123MwanjeMike/suture-port-prometheus-operator">Prometheus port</a>
-                        <a href="https://github.com/123MwanjeMike/suture-port-mariadb-operator">MariaDB port</a>
-                    </div>
-                </article>
+      <section class="tab-panel" id="panel-research" role="tabpanel" aria-labelledby="tab-research" hidden>
+        <h1>Research</h1>
 
-                <article class="project-item">
-                    <h3 class="item-title">Kubernetes Operator Issue Analysis</h3>
-                    <p class="item-meta">Carnegie Mellon University Africa · 2025–2026</p>
-                    <p class="item-description">Analysed GitHub issue reports from Kubernetes operators using natural language processing and BGE embeddings for sentiment analysis, alongside research into operator optimisation.</p>
-                </article>
+        <h2>Research interests</h2>
+        <ul>
+          <li>Reliability and uncertainty in distributed AI systems and inference</li>
+          <li>Systems observability and root-cause diagnosis</li>
+          <li>Runtime adaptation across cloud and edge infrastructure</li>
+          <li>Federated and split learning over imperfect networks</li>
+          <li>Kubernetes and cloud-native systems</li>
+        </ul>
 
-                <article class="project-item">
-                    <h3 class="item-title">Federated Learning in Resource-Constrained Environments</h3>
-                    <p class="item-meta">Mobile Edge Lab, Carnegie Mellon University Africa · 2024 research; 2026 preprint</p>
-                    <p class="item-description">Evaluated client–server communication in federated learning using Flower, Kubernetes, and Raspberry Pi testbeds. This work led to the preprint <a href="https://arxiv.org/abs/2605.03870">Surviving the Edge</a>.</p>
-                </article>
-            </section>
+        <h2>Publications</h2>
+        <article class="entry">
+          <h3>Surviving the Edge: Federated Learning under Networking and Resource Constraints</h3>
+          <p class="byline">Mike Mwanje, Okemawo Obadofin, Theophilus Benson, and João Barros</p>
+          <p class="publication-status">Accepted and presented at ICMLCN · Publication pending · 2026</p>
+          <p>
+            This work studies the behaviour of federated learning under network and resource
+            constraints, with a focus on the systems challenges that arise in edge environments.
+          </p>
+          <p class="entry-links">
+            <a href="https://arxiv.org/abs/2605.03870" target="_blank" rel="noreferrer">arXiv</a>
+            <a href="https://arxiv.org/pdf/2605.03870" target="_blank" rel="noreferrer">PDF</a>
+          </p>
+        </article>
 
-            <section class="section" id="experience">
-                <h2>Experience</h2>
-                <article class="experience-item">
-                    <h3 class="item-title">Independent Researcher</h3>
-                    <p class="item-meta">Jun 2026 – Present</p>
-                    <p class="item-description">Continuing independent research and collaboration in systems and applied machine learning, including co-authoring the AfriLang AI 2026 study on accent-language confusion.</p>
-                </article>
+        <article class="entry">
+          <h3>How Widespread Is Accent-Language Confusion in MMS-LID? A Broad Sweep Across African Accents in AfriSpeech-200</h3>
+          <p class="byline">Emmilly Immaculate Namuganga and Mike Mwanje</p>
+          <p class="publication-status">AfriLang AI 2026 · Proceedings of Machine Learning Research, Vol. 362, pp. 13–24</p>
+          <p>
+            An investigation of accent-language confusion in multilingual speech identification,
+            examining its prevalence across African accents in the AfriSpeech-200 dataset.
+          </p>
+          <p class="entry-links">
+            <a href="https://proceedings.mlr.press/" target="_blank" rel="noreferrer">Proceedings</a>
+            <a href="https://proceedings.mlr.press/v362/" target="_blank" rel="noreferrer">PMLR volume</a>
+          </p>
+        </article>
 
-                <article class="experience-item">
-                    <h3 class="item-title">Research Associate</h3>
-                    <p class="item-meta">Carnegie Mellon University Africa · Aug 2025 – May 2026</p>
-                    <p class="item-description">Researched, implemented, and evaluated approaches to Kubernetes operator optimisation. Analysed operator issue reports using BGE embeddings and natural language processing.</p>
-                </article>
+        <h2>Research projects</h2>
+        <article class="entry">
+          <h3>Suture: Kubernetes Operator Observability</h3>
+          <p>
+            A Go-based reverse proxy for observing and analysing interactions between Kubernetes
+            operators and the Kubernetes API server. The work includes request tracking,
+            watch-event monitoring, duplicate detection, and operational measurements.
+          </p>
+        </article>
+        <article class="entry">
+          <h3>Understanding Kubernetes Operator Issues</h3>
+          <p>
+            Applied natural-language processing and machine-learning methods to classify recurring
+            operational problems reported in Kubernetes operator issue discussions.
+          </p>
+        </article>
+        <article class="entry">
+          <h3>Federated Learning in Resource-Constrained Environments</h3>
+          <p>
+            Built and evaluated a Kubernetes-based federated-learning testbed, studying the effects
+            of network latency, packet loss, and client failures on distributed training.
+          </p>
+        </article>
+      </section>
 
-                <article class="experience-item">
-                    <h3 class="item-title">Graduate Teaching Assistant, Cloud Computing</h3>
-                    <p class="item-meta">Carnegie Mellon University · Jan 2025 – Apr 2025</p>
-                    <p class="item-description">Created and graded Docker and Kubernetes assignments and supported students through office hours and Piazza discussions.</p>
-                </article>
+      <section class="tab-panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" hidden>
+        <h1>Projects</h1>
 
-                <article class="experience-item">
-                    <h3 class="item-title">Research Assistant, Mobile Edge Lab</h3>
-                    <p class="item-meta">Carnegie Mellon University Africa · Jun 2024 – Dec 2024</p>
-                    <p class="item-description">Designed testbed experiments investigating client–server communication in federated learning under network and resource constraints.</p>
-                </article>
+        <article class="entry">
+          <h2>Utility-Optimising Kubernetes Scheduler Extender</h2>
+          <p class="meta">Go · Kubernetes Scheduler API · Kubelet · March–April 2025</p>
+          <p>
+            A scheduler extender that makes placement decisions using a utility-oriented approach
+            to evaluate candidate nodes and workload requirements.
+          </p>
+        </article>
 
-                <article class="experience-item">
-                    <h3 class="item-title">DevOps Engineer</h3>
-                    <p class="item-meta">AirQo · Feb 2022 – Aug 2023</p>
-                    <p class="item-description">Supported CI/CD for a 20-member engineering team. Reduced Google Cloud costs by 30% through infrastructure automation and Kubernetes optimisation, and shortened delivery cycles from two weeks to four days.</p>
-                </article>
+        <article class="entry">
+          <h2>Plaid Shell</h2>
+          <p class="meta">C · Linux · November–December 2024</p>
+          <p>
+            A command-line shell implementation exploring core operating-system concepts,
+            process execution, and command handling.
+          </p>
+        </article>
+      </section>
 
-                <article class="experience-item">
-                    <h3 class="item-title">Technical Lead</h3>
-                    <p class="item-meta">DELV – Career Pathways · Sep 2020 – Feb 2022</p>
-                    <p class="item-description">Led a five-member technical team, coordinating software delivery, cloud deployments, and system performance improvements.</p>
-                </article>
-            </section>
+      <section class="tab-panel" id="panel-experience" role="tabpanel" aria-labelledby="tab-experience" hidden>
+        <h1>Experience</h1>
 
-            <section class="section" id="projects">
-                <h2>Selected Engineering Projects</h2>
-                <article class="project-item">
-                    <h3 class="item-title">Utility-Optimising Kubernetes Scheduler Extender</h3>
-                    <p class="item-meta">Carnegie Mellon University · Mar 2025 – Apr 2025</p>
-                    <p class="item-description">Designed and implemented custom Kubernetes scheduling policies to improve job utility and resource allocation. Integrated the scheduler with Kubernetes and evaluated it on realistic job traces.</p>
-                    <p class="technology">Go, Kubernetes Scheduler API, Kubelet</p>
-                </article>
+        <article class="entry">
+          <h2>Independent Researcher</h2>
+          <p class="meta">June 2026–Present</p>
+        </article>
+        <article class="entry">
+          <h2>Research Associate · Carnegie Mellon University Africa</h2>
+          <p class="meta">August 2025–May 2026</p>
+        </article>
+        <article class="entry">
+          <h2>Graduate Teaching Assistant, Cloud Computing · Carnegie Mellon University</h2>
+          <p class="meta">January–April 2025</p>
+        </article>
+        <article class="entry">
+          <h2>Research Assistant, Mobile Edge Lab · Carnegie Mellon University Africa</h2>
+          <p class="meta">June–December 2024</p>
+        </article>
+        <article class="entry">
+          <h2>DevOps Engineer · AirQo</h2>
+          <p class="meta">February 2022–August 2023</p>
+          <p>
+            Worked on cloud infrastructure supporting air-quality prediction models and a
+            geographically distributed sensor network. Contributed to infrastructure
+            optimisation that reduced Google Cloud Platform costs by 30%, and helped shorten
+            the delivery cycle from two weeks to four days.
+          </p>
+        </article>
+        <article class="entry">
+          <h2>Technical Lead · DELV – Career Pathways</h2>
+          <p class="meta">September 2020–February 2022</p>
+        </article>
 
-                <article class="project-item">
-                    <h3 class="item-title">Plaid Shell</h3>
-                    <p class="item-meta">Carnegie Mellon University · Nov 2024 – Dec 2024</p>
-                    <p class="item-description">Built a Unix command-line shell supporting interactive command parsing, built-in commands, globbing, and command history, using Unix process management primitives.</p>
-                    <p class="technology">C, Linux, test-driven development</p>
-                </article>
-            </section>
+        <h2>Education</h2>
+        <article class="entry">
+          <h3>Carnegie Mellon University Africa</h3>
+          <p>MS in Information Technology · August 2023–May 2025</p>
+        </article>
+        <article class="entry">
+          <h3>Makerere University</h3>
+          <p>BSc in Software Engineering · August 2017–September 2022</p>
+        </article>
 
-            <section class="section" id="education">
-                <h2>Education</h2>
-                <article class="experience-item">
-                    <h3 class="item-title">Master of Science, Information Technology</h3>
-                    <p class="item-meta">Carnegie Mellon University Africa · Aug 2023 – May 2025</p>
-                    <p class="item-description">Focus on cloud computing, distributed systems, and systems engineering.</p>
-                </article>
+        <h2>Technical skills</h2>
+        <dl class="skills">
+          <dt>Programming</dt>
+          <dd>Go, Python, C, Java, JavaScript, Bash</dd>
+          <dt>Infrastructure</dt>
+          <dd>Kubernetes, Docker, Terraform, Ansible, AWS, GCP, Azure, OpenStack, Linux</dd>
+          <dt>Cloud-native</dt>
+          <dd>Argo CD, GitOps, Prometheus, Grafana, Cilium</dd>
+          <dt>Data and machine learning</dt>
+          <dd>Apache Spark, Flower, TensorFlow, scikit-learn, pandas, NLP</dd>
+          <dt>Other</dt>
+          <dd>Git, GitHub Actions, Node.js, Scrum, test-driven development</dd>
+        </dl>
+      </section>
+    </main>
 
-                <article class="experience-item">
-                    <h3 class="item-title">Bachelor of Science, Software Engineering</h3>
-                    <p class="item-meta">Makerere University · Aug 2017 – Sep 2022</p>
-                    <p class="item-description">Software development, system design, and computer science fundamentals.</p>
-                </article>
-            </section>
+    <footer>
+      <p>© <span id="year"></span> Mike Mwanje</p>
+    </footer>
+  </div>
 
-            <section class="section" id="skills">
-                <h2>Technical Skills</h2>
-                <dl class="skills-list">
-                    <div><dt>Programming</dt><dd>Go, Python, C, Java, JavaScript, Bash</dd></div>
-                    <div><dt>Cloud &amp; infrastructure</dt><dd>Kubernetes (including operators), Docker, Terraform, Ansible, AWS, GCP, Azure, OpenStack, Linux administration, Argo CD, GitOps</dd></div>
-                    <div><dt>Distributed &amp; parallel systems</dt><dd>Apache Spark, Flower, Cilium, OpenMP, CUDA</dd></div>
-                    <div><dt>Observability</dt><dd>Prometheus, Grafana</dd></div>
-                    <div><dt>Machine learning &amp; data</dt><dd>TensorFlow, scikit-learn, pandas, NLP</dd></div>
-                    <div><dt>Development practices</dt><dd>Git, GitHub Actions, Node.js, Scrum, test-driven development</dd></div>
-                </dl>
-            </section>
-        </main>
-    </div>
+  <script>
+    (() => {
+      const tabButtons = Array.from(document.querySelectorAll("[data-tab]"));
+      const panels = Array.from(document.querySelectorAll(".tab-panel"));
+
+      function activateTab(name, updateHash = true) {
+        tabButtons.forEach((button) => {
+          const selected = button.dataset.tab === name;
+          button.setAttribute("aria-selected", String(selected));
+          button.tabIndex = selected ? 0 : -1;
+        });
+
+        panels.forEach((panel) => {
+          panel.hidden = panel.id !== `panel-${name}`;
+        });
+
+        if (updateHash) {
+          history.replaceState(null, "", `#${name}`);
+        }
+      }
+
+      tabButtons.forEach((button, index) => {
+        button.addEventListener("click", () => activateTab(button.dataset.tab));
+        button.addEventListener("keydown", (event) => {
+          let nextIndex = index;
+          if (event.key === "ArrowRight") nextIndex = (index + 1) % tabButtons.length;
+          else if (event.key === "ArrowLeft") nextIndex = (index - 1 + tabButtons.length) % tabButtons.length;
+          else if (event.key === "Home") nextIndex = 0;
+          else if (event.key === "End") nextIndex = tabButtons.length - 1;
+          else return;
+
+          event.preventDefault();
+          tabButtons[nextIndex].focus();
+          activateTab(tabButtons[nextIndex].dataset.tab);
+        });
+      });
+
+      document.querySelectorAll("[data-tab-link]").forEach((link) => {
+        link.addEventListener("click", () => activateTab(link.dataset.tabLink));
+      });
+
+      const themeButton = document.getElementById("theme-toggle");
+      const savedTheme = localStorage.getItem("portfolio-theme");
+      const systemPrefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const initialTheme = savedTheme || (systemPrefersDark ? "dark" : "light");
+
+      function setTheme(theme) {
+        document.documentElement.dataset.theme = theme;
+        themeButton.textContent = theme === "dark" ? "Light mode" : "Dark mode";
+        themeButton.setAttribute("aria-label", `Switch to ${theme === "dark" ? "light" : "dark"} mode`);
+        localStorage.setItem("portfolio-theme", theme);
+      }
+
+      themeButton.addEventListener("click", () => {
+        const current = document.documentElement.dataset.theme;
+        setTheme(current === "dark" ? "light" : "dark");
+      });
+
+      setTheme(initialTheme);
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      const requestedTab = window.location.hash.slice(1);
+      const validTabs = tabButtons.map((button) => button.dataset.tab);
+      activateTab(validTabs.includes(requestedTab) ? requestedTab : "home", false);
+    })();
+  </script>
 </body>
 </html>
