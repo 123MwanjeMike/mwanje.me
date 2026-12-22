@@ -11,7 +11,7 @@
   <div class="site-shell">
     <header class="site-header">
       <div class="identity">
-        <a class="site-name" href="#home" data-tab-link="home">Mike Mwanje</a>
+        <a class="site-name" href="#about" data-tab-link="about">Mike Mwanje</a>
         <p class="site-role">Software Engineer &amp; Researcher</p>
       </div>
 
@@ -29,28 +29,36 @@
     </header>
 
     <nav class="tabs" role="tablist" aria-label="Main navigation">
-      <button class="tab-button" id="tab-home" type="button" role="tab"
-              aria-selected="true" aria-controls="panel-home" data-tab="home">Home</button>
+      <button class="tab-button" id="tab-about" type="button" role="tab"
+              aria-selected="true" aria-controls="panel-about" data-tab="about">About</button>
+      <button class="tab-button" id="tab-experience" type="button" role="tab"
+              aria-selected="false" aria-controls="panel-experience" data-tab="experience" tabindex="-1">Experience</button>
       <button class="tab-button" id="tab-publications" type="button" role="tab"
               aria-selected="false" aria-controls="panel-publications" data-tab="publications" tabindex="-1">Publications</button>
       <button class="tab-button" id="tab-projects" type="button" role="tab"
               aria-selected="false" aria-controls="panel-projects" data-tab="projects" tabindex="-1">Projects</button>
-      <button class="tab-button" id="tab-experience" type="button" role="tab"
-              aria-selected="false" aria-controls="panel-experience" data-tab="experience" tabindex="-1">Experience</button>
+      <button class="tab-button" id="tab-tools" type="button" role="tab"
+              aria-selected="false" aria-controls="panel-tools" data-tab="tools" tabindex="-1">Tools</button>
     </nav>
 
     <main>
-      <section class="tab-panel" id="panel-home" role="tabpanel" aria-labelledby="tab-home">
+      <section class="tab-panel" id="panel-about" role="tabpanel" aria-labelledby="tab-about">
         <h1>About</h1>
-        <p class="intro">
-          I am a software engineer and researcher interested in reliable and adaptive distributed
-          systems. My work explores how systems can observe their behaviour, diagnose problems,
-          and adapt when AI workloads run across cloud and edge infrastructure.
-        </p>
-        <p>
-          My experience spans cloud infrastructure, Kubernetes, federated learning, and applied
-          machine learning.
-        </p>
+        <div class="about-intro">
+          <div>
+            <p class="intro">
+              I am a software engineer and researcher interested in reliable and adaptive distributed
+              systems. My work explores how systems can observe their behaviour, diagnose problems,
+              and adapt when AI workloads run across cloud and edge infrastructure.
+            </p>
+            <p>
+              My experience spans cloud infrastructure, Kubernetes, federated learning, and applied
+              machine learning.
+            </p>
+          </div>
+          <img class="profile-photo" src="https://avatars.githubusercontent.com/u/41787587?v=4"
+               alt="Mike Mwanje" width="132" height="132">
+        </div>
 
         <section class="home-section">
           <h2>Interests</h2>
@@ -70,94 +78,6 @@
           <h3>Makerere University</h3>
           <p>BSc in Software Engineering · August 2017–September 2022</p>
         </article>
-      </section>
-
-      <section class="tab-panel" id="panel-publications" role="tabpanel" aria-labelledby="tab-publications" hidden>
-        <h1>Publications</h1>
-        <article class="entry">
-          <h3>Surviving the Edge: Federated Learning under Networking and Resource Constraints</h3>
-          <p class="byline">Mike Mwanje, Okemawo Obadofin, Theophilus Benson, and João Barros</p>
-          <p class="publication-status">Accepted and presented at ICMLCN · Publication pending · 2026</p>
-          <p>
-            This work studies the behaviour of federated learning under network and resource
-            constraints, with a focus on the systems challenges that arise in edge environments.
-          </p>
-          <p class="entry-links">
-            <a href="https://arxiv.org/abs/2605.03870" target="_blank" rel="noreferrer">arXiv</a>
-            <a href="https://arxiv.org/pdf/2605.03870" target="_blank" rel="noreferrer">PDF</a>
-          </p>
-        </article>
-
-        <article class="entry">
-          <h3>How Widespread Is Accent-Language Confusion in MMS-LID? A Broad Sweep Across African Accents in AfriSpeech-200</h3>
-          <p class="byline">Emmilly Immaculate Namuganga and Mike Mwanje</p>
-          <p class="publication-status">AfriLang AI 2026 · Proceedings of Machine Learning Research, Vol. 362, pp. 13–24</p>
-          <p>
-            An investigation of accent-language confusion in multilingual speech identification,
-            examining its prevalence across African accents in the AfriSpeech-200 dataset.
-          </p>
-          <p class="entry-links">
-            <a href="https://proceedings.mlr.press/v362/namuganga26a.html" target="_blank" rel="noreferrer">Proceedings</a>
-            <a href="https://proceedings.mlr.press/v362/" target="_blank" rel="noreferrer">PMLR volume</a>
-          </p>
-        </article>
-      </section>
-
-      <section class="tab-panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" hidden>
-        <h1>Projects</h1>
-
-        <article class="entry">
-          <h2>Kubernetes Operator Observability (Suture)</h2>
-          <p>
-            A Go-based reverse proxy for observing and analysing interactions between Kubernetes
-            operators and the Kubernetes API server. The work includes request tracking,
-            watch-event monitoring, duplicate detection, and operational measurements.
-          </p>
-          <p class="entry-links">
-            <a href="https://github.com/123MwanjeMike/suture-port-argocd-operator" target="_blank" rel="noreferrer">Argo CD port</a>
-            <a href="https://github.com/123MwanjeMike/suture-port-prometheus-operator" target="_blank" rel="noreferrer">Prometheus port</a>
-            <a href="https://github.com/123MwanjeMike/suture-port-mariadb-operator" target="_blank" rel="noreferrer">MariaDB port</a>
-          </p>
-        </article>
-        <article class="entry">
-          <h2>Understanding Kubernetes Operator Issues</h2>
-          <p>
-            Applied natural-language processing and machine-learning methods to classify recurring
-            operational problems reported in Kubernetes operator issue discussions.
-          </p>
-        </article>
-
-        <article class="entry">
-          <h2>Utility-Optimising Kubernetes Scheduler Extender</h2>
-          <p class="meta">Go · Kubernetes Scheduler API · Kubelet · March–April 2025</p>
-          <p>
-            A scheduler extender that makes placement decisions using a utility-oriented approach
-            to evaluate candidate nodes and workload requirements.
-          </p>
-        </article>
-
-        <article class="entry">
-          <h2>Plaid Shell</h2>
-          <p class="meta">C · Linux · November–December 2024</p>
-          <p>
-            A command-line shell implementation exploring core operating-system concepts,
-            process execution, and command handling.
-          </p>
-        </article>
-
-        <h2>Tools</h2>
-        <dl class="skills">
-          <dt>Programming</dt>
-          <dd>Go, Python, C, Java, JavaScript, Bash</dd>
-          <dt>Infrastructure</dt>
-          <dd>Kubernetes, Docker, Terraform, Ansible, AWS, GCP, Azure, OpenStack, Linux</dd>
-          <dt>Cloud-native</dt>
-          <dd>ArgoCD, GitOps, Prometheus, Grafana, Cilium</dd>
-          <dt>Machine learning</dt>
-          <dd>Apache Spark, Flower, TensorFlow, scikit-learn, pandas, NLP</dd>
-          <dt>Other</dt>
-          <dd>Git, GitHub Actions, Node.js, Scrum, test-driven development</dd>
-        </dl>
       </section>
 
       <section class="tab-panel" id="panel-experience" role="tabpanel" aria-labelledby="tab-experience" hidden>
@@ -234,6 +154,96 @@
           </p>
         </article>
       </section>
+
+      <section class="tab-panel" id="panel-publications" role="tabpanel" aria-labelledby="tab-publications" hidden>
+        <h1>Publications</h1>
+        <article class="entry">
+          <h3>Surviving the Edge: Federated Learning under Networking and Resource Constraints</h3>
+          <p class="byline">Mike Mwanje, Okemawo Obadofin, Theophilus Benson, and João Barros</p>
+          <p class="publication-status">Accepted and presented at ICMLCN · Publication pending · 2026</p>
+          <p>
+            This work studies the behaviour of federated learning under network and resource
+            constraints, with a focus on the systems challenges that arise in edge environments.
+          </p>
+          <p class="entry-links">
+            <a href="https://arxiv.org/abs/2605.03870" target="_blank" rel="noreferrer">arXiv</a>
+            <a href="https://arxiv.org/pdf/2605.03870" target="_blank" rel="noreferrer">PDF</a>
+          </p>
+        </article>
+
+        <article class="entry">
+          <h3>How Widespread Is Accent-Language Confusion in MMS-LID? A Broad Sweep Across African Accents in AfriSpeech-200</h3>
+          <p class="byline">Emmilly Immaculate Namuganga and Mike Mwanje</p>
+          <p class="publication-status">AfriLang AI 2026 · Proceedings of Machine Learning Research, Vol. 362, pp. 13–24</p>
+          <p>
+            An investigation of accent-language confusion in multilingual speech identification,
+            examining its prevalence across African accents in the AfriSpeech-200 dataset.
+          </p>
+          <p class="entry-links">
+            <a href="https://proceedings.mlr.press/v362/namuganga26a.html" target="_blank" rel="noreferrer">Proceedings</a>
+            <a href="https://proceedings.mlr.press/v362/" target="_blank" rel="noreferrer">PMLR volume</a>
+          </p>
+        </article>
+      </section>
+
+      <section class="tab-panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" hidden>
+        <h1>Selected Projects</h1>
+        <h2>Current projects</h2>
+
+        <article class="entry">
+          <h3>Kubernetes Operator Observability (Suture)</h3>
+          <p class="meta">2025–Present</p>
+          <p>
+            Instrumentation and monitoring for Kubernetes operators, including request identification
+            and latency measurement. Below are some of the ports.
+          </p>
+          <p class="entry-links">
+            <a href="https://github.com/123MwanjeMike/suture-port-argocd-operator" target="_blank" rel="noreferrer">Argo CD port</a>
+            <a href="https://github.com/123MwanjeMike/suture-port-prometheus-operator" target="_blank" rel="noreferrer">Prometheus port</a>
+            <a href="https://github.com/123MwanjeMike/suture-port-mariadb-operator" target="_blank" rel="noreferrer">MariaDB port</a>
+          </p>
+        </article>
+        <article class="entry">
+
+        <h2>Past projects</h2>
+        <article class="entry">
+          <h3>Utility-Optimising Kubernetes Scheduler Extender</h3>
+          <p class="meta">Go · Kubernetes Scheduler API · Kubelet · March–April 2025</p>
+          <p>
+            A scheduler extender that makes placement decisions using a utility-oriented approach
+            to evaluate candidate nodes and workload requirements.
+          </p>
+        </article>
+
+        <article class="entry">
+          <h3>Plaid Shell</h3>
+          <p class="meta">C · Linux · November–December 2024</p>
+          <p>
+            A command-line shell implementation exploring core operating-system concepts,
+            process execution, and command handling.
+          </p>
+        </article>
+      </section>
+
+      <section class="tab-panel" id="panel-tools" role="tabpanel" aria-labelledby="tab-tools" hidden>
+        <h1>Tools</h1>
+        <dl class="skills">
+          <dt>Programming languages</dt>
+          <dd>Go, Python, C, Java, JavaScript, Bash</dd>
+          <dt>Cloud platforms</dt>
+          <dd>AWS, Google Cloud (GCP), Azure, OpenStack</dd>
+          <dt>Infrastructure</dt>
+          <dd>Linux, Docker, Kubernetes, Kubernetes Operators, Terraform, Ansible</dd>
+          <dt>Cloud-native tools</dt>
+          <dd>Argo CD, Prometheus, Grafana, Cilium</dd>
+          <dt>Machine learning &amp; data</dt>
+          <dd>TensorFlow, Flower, scikit-learn, pandas, Apache Spark, NLP</dd>
+          <dt>Parallel computing</dt>
+          <dd>OpenMP, CUDA</dd>
+          <dt>Development</dt>
+          <dd>Git, GitHub Actions, Node.js, GitOps, Scrum, test-driven development</dd>
+        </dl>
+      </section>
     </main>
 
     <footer>
@@ -309,13 +319,14 @@
           research: "publications",
           "selected-research": "projects",
           technical: "experience",
-          skills: "home",
-          education: "home"
+          skills: "tools",
+          home: "about",
+          education: "about"
         };
         const tab = Object.prototype.hasOwnProperty.call(aliases, requestedTab)
           ? aliases[requestedTab]
           : requestedTab;
-        activateTab(validTabs.includes(tab) ? tab : "home", false);
+        activateTab(validTabs.includes(tab) ? tab : "about", false);
       }
 
       window.addEventListener("hashchange", showTabFromHash);
