@@ -31,8 +31,8 @@
     <nav class="tabs" role="tablist" aria-label="Main navigation">
       <button class="tab-button" id="tab-home" type="button" role="tab"
               aria-selected="true" aria-controls="panel-home" data-tab="home">Home</button>
-      <button class="tab-button" id="tab-research" type="button" role="tab"
-              aria-selected="false" aria-controls="panel-research" data-tab="research" tabindex="-1">Research</button>
+      <button class="tab-button" id="tab-publications" type="button" role="tab"
+              aria-selected="false" aria-controls="panel-publications" data-tab="publications" tabindex="-1">Publications</button>
       <button class="tab-button" id="tab-projects" type="button" role="tab"
               aria-selected="false" aria-controls="panel-projects" data-tab="projects" tabindex="-1">Projects</button>
       <button class="tab-button" id="tab-experience" type="button" role="tab"
@@ -70,26 +70,10 @@
           <h3>Makerere University</h3>
           <p>BSc in Software Engineering · August 2017–September 2022</p>
         </article>
-
-        <h2>Technical skills</h2>
-        <dl class="skills">
-          <dt>Programming</dt>
-          <dd>Go, Python, C, Java, JavaScript, Bash</dd>
-          <dt>Infrastructure</dt>
-          <dd>Kubernetes, Docker, Terraform, Ansible, AWS, GCP, Azure, OpenStack, Linux</dd>
-          <dt>Cloud-native</dt>
-          <dd>ArgoCD, GitOps, Prometheus, Grafana, Cilium</dd>
-          <dt>Machine learning</dt>
-          <dd>Apache Spark, Flower, TensorFlow, scikit-learn, pandas, NLP</dd>
-          <dt>Other</dt>
-          <dd>Git, GitHub Actions, Node.js, Scrum, test-driven development</dd>
-        </dl>
       </section>
 
-      <section class="tab-panel" id="panel-research" role="tabpanel" aria-labelledby="tab-research" hidden>
-        <h1>Research</h1>
-
-        <h2>Publications</h2>
+      <section class="tab-panel" id="panel-publications" role="tabpanel" aria-labelledby="tab-publications" hidden>
+        <h1>Publications</h1>
         <article class="entry">
           <h3>Surviving the Edge: Federated Learning under Networking and Resource Constraints</h3>
           <p class="byline">Mike Mwanje, Okemawo Obadofin, Theophilus Benson, and João Barros</p>
@@ -113,31 +97,35 @@
             examining its prevalence across African accents in the AfriSpeech-200 dataset.
           </p>
           <p class="entry-links">
-            <a href="https://proceedings.mlr.press/" target="_blank" rel="noreferrer">Proceedings</a>
+            <a href="https://proceedings.mlr.press/v362/namuganga26a.html" target="_blank" rel="noreferrer">Proceedings</a>
             <a href="https://proceedings.mlr.press/v362/" target="_blank" rel="noreferrer">PMLR volume</a>
-          </p>
-        </article>
-
-        <h2>Research projects</h2>
-        <article class="entry">
-          <h3>Kubernetes Operator Observability</h3>
-          <p>
-            A Go-based reverse proxy for observing and analysing interactions between Kubernetes
-            operators and the Kubernetes API server. The work includes request tracking,
-            watch-event monitoring, duplicate detection, and operational measurements.
-          </p>
-        </article>
-        <article class="entry">
-          <h3>Understanding Kubernetes Operator Issues</h3>
-          <p>
-            Applied natural-language processing and machine-learning methods to classify recurring
-            operational problems reported in Kubernetes operator issue discussions.
           </p>
         </article>
       </section>
 
       <section class="tab-panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" hidden>
         <h1>Projects</h1>
+
+        <article class="entry">
+          <h2>Kubernetes Operator Observability (Suture)</h2>
+          <p>
+            A Go-based reverse proxy for observing and analysing interactions between Kubernetes
+            operators and the Kubernetes API server. The work includes request tracking,
+            watch-event monitoring, duplicate detection, and operational measurements.
+          </p>
+          <p class="entry-links">
+            <a href="https://github.com/123MwanjeMike/suture-port-argocd-operator" target="_blank" rel="noreferrer">Argo CD port</a>
+            <a href="https://github.com/123MwanjeMike/suture-port-prometheus-operator" target="_blank" rel="noreferrer">Prometheus port</a>
+            <a href="https://github.com/123MwanjeMike/suture-port-mariadb-operator" target="_blank" rel="noreferrer">MariaDB port</a>
+          </p>
+        </article>
+        <article class="entry">
+          <h2>Understanding Kubernetes Operator Issues</h2>
+          <p>
+            Applied natural-language processing and machine-learning methods to classify recurring
+            operational problems reported in Kubernetes operator issue discussions.
+          </p>
+        </article>
 
         <article class="entry">
           <h2>Utility-Optimising Kubernetes Scheduler Extender</h2>
@@ -156,40 +144,94 @@
             process execution, and command handling.
           </p>
         </article>
+
+        <h2>Tools</h2>
+        <dl class="skills">
+          <dt>Programming</dt>
+          <dd>Go, Python, C, Java, JavaScript, Bash</dd>
+          <dt>Infrastructure</dt>
+          <dd>Kubernetes, Docker, Terraform, Ansible, AWS, GCP, Azure, OpenStack, Linux</dd>
+          <dt>Cloud-native</dt>
+          <dd>ArgoCD, GitOps, Prometheus, Grafana, Cilium</dd>
+          <dt>Machine learning</dt>
+          <dd>Apache Spark, Flower, TensorFlow, scikit-learn, pandas, NLP</dd>
+          <dt>Other</dt>
+          <dd>Git, GitHub Actions, Node.js, Scrum, test-driven development</dd>
+        </dl>
       </section>
 
       <section class="tab-panel" id="panel-experience" role="tabpanel" aria-labelledby="tab-experience" hidden>
         <h1>Experience</h1>
-
         <article class="entry">
-          <h2>Independent Researcher</h2>
+          <h2>Independent Researcher · Unaffiliated</h2>
           <p class="meta">June 2026–Present</p>
+          <p>
+            Exploring alternative directions in previous research projects and collaborating
+            on related work in systems and applied machine learning. Co-authored the study
+            on accent-language confusion in MMS-LID, published in the proceedings of
+            AfriLang AI 2026.
+          </p>
         </article>
+
         <article class="entry">
           <h2>Research Associate · Carnegie Mellon University Africa</h2>
           <p class="meta">August 2025–May 2026</p>
+          <p>
+            Conducted research, implemented and tested solutions for optimising Kubernetes
+            operators. Applied natural language processing (NLP) and BGE embeddings to
+            analyse sentiment in Kubernetes operator GitHub issues.
+          </p>
         </article>
+
         <article class="entry">
           <h2>Graduate Teaching Assistant, Cloud Computing · Carnegie Mellon University</h2>
           <p class="meta">January–April 2025</p>
+          <p>
+            Created and graded Docker and Kubernetes project assignments to help students
+            meet course learning objectives. Explained concepts and assignment requirements
+            through office hours and Piazza discussions. Supported students in developing
+            practical containerisation and orchestration skills; students reported exceeding
+            their initial expectations.
+          </p>
         </article>
+
         <article class="entry">
           <h2>Research Assistant, Mobile Edge Lab · Carnegie Mellon University Africa</h2>
           <p class="meta">June–December 2024</p>
+          <p>
+            Conducted experiments to improve client–server communication and model training
+            accuracy in federated learning under resource and network constraints. Reviewed
+            research literature and frameworks such as Flower, and analysed experimental data
+            from Kubernetes and Raspberry Pi testbeds to investigate possible solutions.
+            Co-authored a paper on federated learning in constrained environments, subsequently
+            accepted and presented at ICMLCN, with publication pending.
+          </p>
         </article>
+
         <article class="entry">
           <h2>DevOps Engineer · AirQo</h2>
           <p class="meta">February 2022–August 2023</p>
           <p>
             Worked on cloud infrastructure supporting air-quality prediction models and a
-            geographically distributed sensor network. Contributed to infrastructure
-            optimisation that reduced Google Cloud Platform costs by 30%, and helped shorten
-            the delivery cycle from two weeks to four days.
+            geographically distributed sensor network. Facilitated CI/CD for a 20-member
+            software development team working on shared Linux virtual machines. Optimised
+            infrastructure through automation scripts in a virtualised Kubernetes environment,
+            reducing Google Cloud Platform costs by 30%. Streamlined deployments and
+            applied performance-tuning techniques, helping shorten the delivery cycle
+            from two weeks to four days.
           </p>
         </article>
+
         <article class="entry">
           <h2>Technical Lead · DELV – Career Pathways</h2>
           <p class="meta">September 2020–February 2022</p>
+          <p>
+            Led a five-member technical team responsible for a website project, focusing
+            on system configuration and cloud deployment to improve delivery timelines.
+            Guided developers in meeting client requirements and improving system efficiency
+            through targeted performance tuning. Oversaw project deployment and completion,
+            ensuring robust operations and streamlined processes.
+          </p>
         </article>
       </section>
     </main>
@@ -259,9 +301,25 @@
 
       setTheme(initialTheme);
 
-      const requestedTab = window.location.hash.slice(1);
       const validTabs = tabButtons.map((button) => button.dataset.tab);
-      activateTab(validTabs.includes(requestedTab) ? requestedTab : "home", false);
+
+      function showTabFromHash() {
+        const requestedTab = window.location.hash.slice(1);
+        const aliases = {
+          research: "publications",
+          "selected-research": "projects",
+          technical: "experience",
+          skills: "home",
+          education: "home"
+        };
+        const tab = Object.prototype.hasOwnProperty.call(aliases, requestedTab)
+          ? aliases[requestedTab]
+          : requestedTab;
+        activateTab(validTabs.includes(tab) ? tab : "home", false);
+      }
+
+      window.addEventListener("hashchange", showTabFromHash);
+      showTabFromHash();
     })();
   </script>
 </body>
